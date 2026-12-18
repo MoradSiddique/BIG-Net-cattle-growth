@@ -1,0 +1,10 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.zip
+tokens/
