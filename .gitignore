@@ -8,3 +8,8 @@ __pycache__/
 *.npy
 *.zip
 tokens/
+outputs/bignet/tokens/
+outputs/bignet/sim/
+outputs/bignet/smoke/
+outputs/bignet/logs/locks/
+outputs/bignet/manuscript/

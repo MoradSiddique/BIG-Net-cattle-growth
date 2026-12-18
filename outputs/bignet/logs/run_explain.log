@@ -1,0 +1,36 @@
+﻿python.exe : C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not 
+available (SwiGLU)
+At line:1 char:689
++ ... "Continue"; & ..\.venv\Scripts\python.exe -u s25_bn_explain.py *> ..\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Morad\...ilable (SwiGLU):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not 
+available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not 
+available (Block)
+  warnings.warn("xFormers is not available (Block)")
+C:\Users\Morad\Documents\Claude Code\Time Series\Code\bignet\bn_encoder.py:211: UserWarning: Converting a tensor with 
+requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  hist.append([float(x) for x in (loss, l_view, l_time, l_order, l_weak, l_h)])
+       group  mean_abs_shapley_kg_d
+   M2 record               0.094333
+   M1 record               0.080845
+birth weight               0.063542
+   M1 photos               0.020174
+   M2 photos               0.018607
+       breed               0.003907
+         sex               0.002639
+           birth:Front  birth:Back  birth:Side  birth:Upper  M1:Front  M1:Back  M1:Side  M1:Upper  M2:Front  M2:Back  M2:Side  M2:Upper
+birth              0.0         0.0         0.0          0.0     0.118    0.122    0.118     0.129     0.119    0.127    0.127     0.140
+M1 record          0.0         0.0         0.0          0.0     0.114    0.149    0.113     0.116     0.115    0.153    0.119     0.122
+M2 record          0.0         0.0         0.0          0.0     0.115    0.154    0.114     0.111     0.113    0.156    0.118     0.119
+figures in C:\Users\Morad\Documents\Claude Code\Time Series\Code\outputs\bignet\figures

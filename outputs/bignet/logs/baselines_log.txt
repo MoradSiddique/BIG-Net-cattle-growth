@@ -1,0 +1,9 @@
+  N1 LSTM                      May (M1+M2 -> M3)        kfold   1641.4s  MAE_ADG=0.1595
+  N2 GRU                       May (M1+M2 -> M3)        kfold   1463.5s  MAE_ADG=0.1625
+  M7 MobileNet fusion          May (M1+M2 -> M3)        kfold     24.2s  MAE_ADG=0.1177
+  N1 LSTM                      April (birth+M1 -> M2)   kfold   1107.2s  MAE_ADG=0.0980
+  N2 GRU                       April (birth+M1 -> M2)   kfold   1014.1s  MAE_ADG=0.0988
+  M7 MobileNet fusion          April (birth+M1 -> M2)   kfold     19.2s  MAE_ADG=0.0899
+  N1 LSTM                      Apr2m (birth+M1 -> M3, 61 d) kfold   1048.7s  MAE_ADG=0.0901
+  N2 GRU                       Apr2m (birth+M1 -> M3, 61 d) kfold   1008.7s  MAE_ADG=0.0921
+  M7 MobileNet fusion          Apr2m (birth+M1 -> M3, 61 d) kfold     18.8s  MAE_ADG=0.0788

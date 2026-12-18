@@ -1,0 +1,35 @@
+﻿..\.venv\Scripts\python.exe : C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not 
+available (SwiGLU)
+At line:1 char:587
++ ... tch {} } }; ..\.venv\Scripts\python.exe -u s21_bn_cv.py --smoke --met ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Morad\...ilable (SwiGLU):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not 
+available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not 
+available (Block)
+  warnings.warn("xFormers is not available (Block)")
+C:\Users\Morad\Documents\Claude Code\Time Series\Code\bignet\bn_encoder.py:211: UserWarning: Converting a tensor with 
+requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  hist.append([float(x) for x in (loss, l_view, l_time, l_order, l_weak, l_h)])
+  step   0 loss 9.927 view 4.443 time 3.251 order 0.696 weak 1.171 hsic 0.714
+  step  10 loss 7.261 view 3.365 time 2.313 order 0.686 weak 0.924 hsic 0.316
+  step  20 loss 6.232 view 3.002 time 2.196 order 0.664 weak 0.391 hsic 0.310
+  step  30 loss 6.275 view 2.848 time 1.678 order 0.664 weak 0.987 hsic 0.430
+  step  40 loss 7.391 view 2.417 time 1.229 order 0.576 weak 3.086 hsic 0.372
+  step  50 loss 4.649 view 2.258 time 1.078 order 0.606 weak 0.555 hsic 0.454
+  step  59 loss 4.546 view 2.444 time 1.180 order 0.644 weak 0.292 hsic 0.308
+  checks: {'repeat': 0, 'fold': 0, 'variant': 'full', 'n_train': 78, 'seconds': 180.672, 'reid_top1': 0.4, 'reid_chance': 0.05, 'reid_top1_allviews': 0.6, 'bcs_probe_r2': -0.104, 'final_loss': 5.256, 'final_view': 2.533, 'final_time': 1.292, 'final_order': 0.608, 'final_weak': 0.776, 'final_hsic': 0.35}
+    BIG-Net May r0 f0: MAE_ADG=0.2210 cov80=0.90  fit 267s  total 447s
+  BIG-Net                      May           447s  MAE_ADG=0.2210
+    BIG-Net April r0 f0: MAE_ADG=0.1635 cov80=0.90  fit 159s  total 159s
+  BIG-Net                      April         159s  MAE_ADG=0.1635

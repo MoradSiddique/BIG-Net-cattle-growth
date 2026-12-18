@@ -1,0 +1,55 @@
+﻿..\.venv\Scripts\python.exe : C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not 
+available (SwiGLU)
+At line:1 char:587
++ ... tch {} } }; ..\.venv\Scripts\python.exe -u tests\t08_encoders_rep0.py ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Morad\...ilable (SwiGLU):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not 
+available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not 
+available (Block)
+  warnings.warn("xFormers is not available (Block)")
+C:\Users\Morad\Documents\Claude Code\Time Series\Code\bignet\bn_encoder.py:211: UserWarning: Converting a tensor with 
+requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  hist.append([float(x) for x in (loss, l_view, l_time, l_order, l_weak, l_h)])
+  step   0 loss 11.159 view 4.843 time 3.157 order 0.706 weak 2.094 hsic 0.712
+  step  10 loss 6.738 view 3.010 time 2.259 order 0.674 weak 0.716 hsic 0.416
+  step  20 loss 5.614 view 2.440 time 1.527 order 0.679 weak 0.851 hsic 0.456
+  step  30 loss 7.716 view 2.806 time 1.457 order 0.583 weak 2.791 hsic 0.370
+  step  40 loss 5.539 view 2.434 time 0.965 order 0.589 weak 1.473 hsic 0.373
+  step  50 loss 5.071 view 2.603 time 1.247 order 0.591 weak 0.637 hsic 0.288
+  step  59 loss 4.665 view 2.201 time 1.016 order 0.554 weak 0.663 hsic 0.508
+  checks: {'repeat': 0, 'fold': 1, 'variant': 'full', 'n_train': 78, 'seconds': 284.37, 'reid_top1': 0.388, 'reid_chance': 0.05, 'reid_top1_allviews': 0.6, 'bcs_probe_r2': 0.13, 'final_loss': 4.908, 'final_view': 2.433, 'final_time': 1.079, 'final_order': 0.58, 'final_weak': 0.687, 'final_hsic': 0.419}
+  step   0 loss 9.119 view 4.605 time 3.009 order 0.695 weak 0.470 hsic 0.687
+  step  10 loss 7.504 view 3.347 time 2.205 order 0.751 weak 1.111 hsic 0.465
+  step  20 loss 5.657 view 2.771 time 1.764 order 0.637 weak 0.371 hsic 0.433
+  step  30 loss 4.637 view 2.416 time 1.254 order 0.614 weak 0.302 hsic 0.358
+  step  40 loss 4.894 view 2.524 time 1.008 order 0.677 weak 0.628 hsic 0.395
+  step  50 loss 4.286 view 2.375 time 0.972 order 0.583 weak 0.252 hsic 0.395
+  step  59 loss 4.353 view 2.103 time 0.934 order 0.584 weak 0.669 hsic 0.355
+  checks: {'repeat': 0, 'fold': 2, 'variant': 'full', 'n_train': 78, 'seconds': 279.725, 'reid_top1': 0.4, 'reid_chance': 0.05, 'reid_top1_allviews': 0.65, 'bcs_probe_r2': -0.153, 'final_loss': 4.303, 'final_view': 2.307, 'final_time': 0.966, 'final_order': 0.606, 'final_weak': 0.328, 'final_hsic': 0.399}
+  step   0 loss 11.023 view 4.978 time 3.179 order 0.683 weak 1.761 hsic 0.764
+  step  10 loss 6.770 view 3.188 time 2.230 order 0.682 weak 0.439 hsic 0.572
+  step  20 loss 6.417 view 2.833 time 1.476 order 0.681 weak 1.402 hsic 0.366
+  step  30 loss 5.152 view 2.478 time 1.423 order 0.640 weak 0.299 hsic 0.632
+  step  40 loss 4.411 view 2.372 time 1.158 order 0.615 weak 0.171 hsic 0.403
+  step  50 loss 5.031 view 2.289 time 1.020 order 0.623 weak 0.981 hsic 0.430
+  step  59 loss 4.711 view 2.026 time 0.975 order 0.587 weak 0.996 hsic 0.420
+  checks: {'repeat': 0, 'fold': 3, 'variant': 'full', 'n_train': 79, 'seconds': 239.513, 'reid_top1': 0.421, 'reid_chance': 0.053, 'reid_top1_allviews': 0.632, 'bcs_probe_r2': 0.199, 'final_loss': 4.844, 'final_view': 2.373, 'final_time': 1.184, 'final_order': 0.605, 'final_weak': 0.554, 'final_hsic': 0.431}
+  step   0 loss 10.674 view 4.813 time 2.895 order 0.694 weak 1.997 hsic 0.622
+  step  10 loss 6.868 view 3.137 time 2.122 order 0.697 weak 0.806 hsic 0.455
+  step  20 loss 6.820 view 3.024 time 1.922 order 0.681 weak 1.000 hsic 0.533
+  step  30 loss 5.280 view 2.658 time 1.200 order 0.607 weak 0.721 hsic 0.398
+  step  40 loss 5.025 view 2.430 time 0.975 order 0.664 weak 0.851 hsic 0.437
+  step  50 loss 4.562 view 2.195 time 0.955 order 0.566 weak 0.761 hsic 0.369
+  step  59 loss 5.050 view 2.333 time 0.818 order 0.605 weak 1.197 hsic 0.398
+  checks: {'repeat': 0, 'fold': 4, 'variant': 'full', 'n_train': 79, 'seconds': 202.655, 'reid_top1': 0.5, 'reid_chance': 0.053, 'reid_top1_allviews': 0.684, 'bcs_probe_r2': -0.103, 'final_loss': 4.949, 'final_view': 2.474, 'final_time': 1.069, 'final_order': 0.597, 'final_weak': 0.758, 'final_hsic': 0.348}

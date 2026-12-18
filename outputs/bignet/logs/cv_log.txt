@@ -1,0 +1,20 @@
+# Fri Dec 18 01:19:12 2026 {"methods": ["BIG-Net"], "origins": ["May", "April"], "repeats": 10, "n_train": null, "enc_steps": 60, "ft_steps": 300, "members": 5, "smoke": true}
+  BIG-Net                      May           447s  MAE_ADG=0.2210
+  BIG-Net                      April         159s  MAE_ADG=0.1635
+# Fri Dec 18 16:04:01 2026 {"methods": ["BIG-Net"], "origins": ["May", "April", "Apr2m", "Transfer"], "repeats": 10, "n_train": null, "enc_steps": 60, "ft_steps": 200, "members": 5, "smoke": false}
+  BIG-Net                      May          7496s  MAE_ADG=0.1165
+# Fri Dec 18 18:08:37 2026 {"methods": ["BIG-Net -photos", "BIG-Net -curve", "BIG-Net -ODE", "BIG-Net -sim", "BIG-Net -warp", "BIG-Net -SSL", "BIG-Net -split"], "origins": ["May"], "repeats": 2, "n_train": null, "enc_steps": 60, "ft_steps": 200, "members": 5, "smoke": false}
+  BIG-Net -photos              May           191s  MAE_ADG=0.1143
+  BIG-Net -curve               May           260s  MAE_ADG=0.1173
+  BIG-Net -ODE                 May           283s  MAE_ADG=0.1146
+  BIG-Net                      April        1302s  MAE_ADG=0.0891
+  BIG-Net -sim                 May           326s  MAE_ADG=0.1167
+  BIG-Net -warp                May           347s  MAE_ADG=0.1145
+  BIG-Net -SSL                 May          1034s  MAE_ADG=0.1146
+  BIG-Net                      Apr2m        2226s  MAE_ADG=0.0782
+  BIG-Net                      Transfer     2375s  MAE_ADG=0.1173
+  BIG-Net -split               May          3904s  MAE_ADG=0.1156
+# Fri Dec 18 19:48:47 2026 {"methods": ["BIG-Net"], "origins": ["May"], "repeats": 2, "n_train": [20, 40, 60], "enc_steps": 60, "ft_steps": 200, "members": 5, "smoke": false}
+  BIG-Net (n=20)               May          3367s  MAE_ADG=0.1320
+  BIG-Net (n=40)               May          2464s  MAE_ADG=0.1205
+  BIG-Net (n=60)               May          2185s  MAE_ADG=0.1140

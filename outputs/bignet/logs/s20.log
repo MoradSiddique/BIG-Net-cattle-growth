@@ -1,0 +1,34 @@
+﻿..\.venv\Scripts\python.exe : C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not 
+available (SwiGLU)
+At line:1 char:638
++ ... rt-Sleep 1; ..\.venv\Scripts\python.exe -u s20_bn_tokens.py *> ..\out ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Morad\...ilable (SwiGLU):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\attention.py:33: UserWarning: xFormers is not 
+available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\Morad\Documents\Claude Code\Time 
+Series\Code\.cache\torch\hub\facebookresearch_dinov2_main\dinov2\layers\block.py:40: UserWarning: xFormers is not 
+available (Block)
+  warnings.warn("xFormers is not available (Block)")
+50/784 photos  27s  eta 392s
+100/784 photos  58s  eta 393s
+150/784 photos  85s  eta 359s
+200/784 photos  112s  eta 326s
+250/784 photos  139s  eta 296s
+300/784 photos  165s  eta 266s
+350/784 photos  195s  eta 241s
+400/784 photos  221s  eta 212s
+450/784 photos  251s  eta 186s
+500/784 photos  282s  eta 160s
+550/784 photos  322s  eta 137s
+600/784 photos  362s  eta 111s
+650/784 photos  397s  eta 82s
+700/784 photos  439s  eta 53s
+750/784 photos  472s  eta 21s
+done C:\Users\Morad\Documents\Claude Code\Time Series\Code\outputs\bignet\tokens\tokens_b8.npy (784, 5, 257, 384)
