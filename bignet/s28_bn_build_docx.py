@@ -13,8 +13,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1] / "outputs" / "bignet"
 TAB, FIG = ROOT / "tables", ROOT / "figures"
 MAN = ROOT / "manuscript"
-SRC = MAN / "BIG-Net_manuscript_v1_source.md"
-OUT = MAN / "BIG-Net_manuscript_v1.html"
+SRC = MAN / "BIG-Net_manuscript_v3_source.md"
+OUT = MAN / "BIG-Net_manuscript_v3.html"
 
 
 def fmt_p(p):

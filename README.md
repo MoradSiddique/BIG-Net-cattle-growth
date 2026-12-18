@@ -4,10 +4,14 @@
 next-month growth of individual cattle from farm records and four-view smartphone photographs.
 This repository holds the code, data and results of the study:
 
-> A biology-informed multimodal deep network for forecasting individual cattle growth matches,
-> but does not beat, the herd-mean gain: an equivalence benchmark (manuscript under review).
+> **BIG-Net: a biology-informed multimodal network for individual cattle growth forecasting with
+> calibrated uncertainty and a noise-ceiling benchmark** (manuscript under review).
 
 Repository: https://github.com/MoradSiddique/BIG-Net-cattle-growth
+
+![BIG-Net pipeline](outputs/bignet/figures/manuscript/Fig1_bignet_pipeline.png)
+
+*BIG-Net as built: records and masked four-view photos up to the forecast origin (1) feed a DINOv2 encoder adapted by LoRA and self-supervised objectives inside each training fold (2); a multimodal transformer (3) sets the parameters of a time-warped Brody growth curve anchored at the last weighing (4), pretrained on 100,000 simulated calves; five inner-fold ensemble members give out-of-bag shrinkage toward the herd-mean gain and conformal intervals (5).*
 
 ## Main result: BIG-Net is statistically equivalent to the mean-gain baseline
 
@@ -134,6 +138,10 @@ was permitted by the Department of Livestock Services, Bangladesh, and approved 
 Review Committee, Faculty of Biological Science and Technology, Jashore University of Science and
 Technology (ERC/FBST/JUST/2025-210). June records are used only as forecast targets and June
 photographs are never read by any model.
+
+## Citation
+
+F. Chowdhury, M.M. Siddique, S.M. Galib, M.N. Adnan, M.R. Karim, BIG-Net: a biology-informed multimodal network for individual cattle growth forecasting with calibrated uncertainty and a noise-ceiling benchmark (under review). Code and data: https://github.com/MoradSiddique/BIG-Net-cattle-growth. Companion repository (LGS-MV pipeline, comparison methods, raw workbooks): https://github.com/MoradSiddique/LGS-MV-cattle-growth.
 
 ## Licence
 

@@ -1,4 +1,4 @@
-# Build BIG-Net_manuscript_v1.docx and .pdf from the markdown source, through MS Word (COM).
+# Build BIG-Net_manuscript_v3.docx and .pdf from the markdown source, through MS Word (COM).
 # The HTML is inserted into a blank document (opening the HTML and saving it as docx hangs in Word 16).
 $ErrorActionPreference = "Stop"
 $code = Split-Path -Parent $PSScriptRoot
@@ -7,9 +7,9 @@ $py = Join-Path $code ".venv\Scripts\python.exe"
 if ($LASTEXITCODE -ne 0) { throw "html build failed" }
 
 $man = Join-Path $code "outputs\bignet\manuscript"
-$html = Join-Path $man "BIG-Net_manuscript_v1.html"
-$docx = [string](Join-Path $man "BIG-Net_manuscript_v1.docx")
-$pdf = [string](Join-Path $man "BIG-Net_manuscript_v1.pdf")
+$html = Join-Path $man "BIG-Net_manuscript_v3.html"
+$docx = [string](Join-Path $man "BIG-Net_manuscript_v3.docx")
+$pdf = [string](Join-Path $man "BIG-Net_manuscript_v3.pdf")
 $sw = [Diagnostics.Stopwatch]::StartNew()
 
 $word = New-Object -ComObject Word.Application
@@ -62,6 +62,12 @@ try {
     $ps.LineNumbering.RestartMode = 2
     $ps.LineNumbering.CountBy = 1
     $null = $doc.Sections.Item(1).Footers.Item(1).PageNumbers.Add(1, $true)
+    $src = Join-Path $man "BIG-Net_manuscript_v3_source.md"
+    $m = [regex]::Match([IO.File]::ReadAllText($src), 'title:\s*"(.*)"')
+    if ($m.Success) {
+        $tp = [System.__ComObject].InvokeMember("Item", "GetProperty", $null, $doc.BuiltInDocumentProperties, @("Title"))
+        [void][System.__ComObject].InvokeMember("Value", "SetProperty", $null, $tp, @($m.Groups[1].Value))
+    }
     $doc.SaveAs2($docx, 16)
     "saved $($sw.Elapsed.TotalSeconds)"
     $doc.SaveAs2($pdf, 17)
