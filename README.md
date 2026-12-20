@@ -141,7 +141,7 @@ photographs are never read by any model.
 
 ## Citation
 
-F. Chowdhury, M.M. Siddique, S.M. Galib, M.N. Adnan, M.R. Karim, BIG-Net: a biology-informed multimodal network for individual cattle growth forecasting with calibrated uncertainty and a noise-ceiling benchmark (under review). Code and data: https://github.com/MoradSiddique/BIG-Net-cattle-growth. Companion repository (LGS-MV pipeline, comparison methods, raw workbooks): https://github.com/MoradSiddique/LGS-MV-cattle-growth.
+F. Chowdhury, M.M. Siddique, S.M. Galib, M.N. Adnan, M.N.A. Sheikh, BIG-Net: a biology-informed multimodal network for individual cattle growth forecasting with calibrated uncertainty and a noise-ceiling benchmark (under review). Code and data: https://github.com/MoradSiddique/BIG-Net-cattle-growth. Companion repository (LGS-MV pipeline, comparison methods, raw workbooks): https://github.com/MoradSiddique/LGS-MV-cattle-growth.
 
 ## Licence
 
